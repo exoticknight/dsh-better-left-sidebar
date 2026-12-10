@@ -2,7 +2,7 @@
 
 简体中文 | [English](README.en.md)
 
-[![CI](https://github.com/exoticknight/dsh-better-left-sidebar/actions/workflows/ci.yml/badge.svg)](https://github.com/exoticknight/dsh-better-left-sidebar/actions/workflows/ci.yml) [![License](https://img.shields.io/github/license/exoticknight/dsh-better-left-sidebar)](LICENSE) ![DSH](https://img.shields.io/badge/DSH-0.2.2--rc.5-blue) [![Maintained with RED](https://img.shields.io/badge/maintained_with-RED-C1121F)](https://github.com/exoticknight/red)
+[![CI](https://github.com/exoticknight/dsh-better-left-sidebar/actions/workflows/ci.yml/badge.svg)](https://github.com/exoticknight/dsh-better-left-sidebar/actions/workflows/ci.yml) [![License](https://img.shields.io/github/license/exoticknight/dsh-better-left-sidebar)](LICENSE) [![Maintained with RED](https://img.shields.io/badge/maintained_with-RED-C1121F)](https://github.com/exoticknight/red)
 
 [![dsh.pub registry status](https://dsh.pub/api/badges/exoticknight/dsh-better-left-sidebar.svg)](https://dsh.pub/en/plugins/?q=exoticknight%2Fdsh-better-left-sidebar) [![Listed on DSH Market](https://raw.githubusercontent.com/2BingLing/dsh-market/master/assets/readme/badge-listed-en.svg)](https://dsh.market/?q=exoticknight%2Fdsh-better-left-sidebar)
 
@@ -15,13 +15,9 @@
   <img src="https://raw.githubusercontent.com/exoticknight/dsh-better-left-sidebar/main/docs/images/sidebar-hover.png" alt="展开导航：完整入口覆盖在侧栏上，不会挤动对话区" width="49%" />
 </div>
 
-<p align="center"><sub>界面截图基于 DSH 0.2.1-rc.3。</sub></p>
-
 <!-- client:end -->
 
 ## 功能
-
-> `0.2.0` 新增余额小组件，保留原生整体收起，并移除旧的第三方小组件插槽。依赖旧接口的插件请先阅读下方升级说明。
 
 - **让会话始终留在主位**：工作区和会话列表保留在独立宽栏；展开导航时覆盖在其上，不会挤窄对话区。
 - **把全局入口收纳起来**：品牌、面板和工具可分布在左侧窄栏，空出更完整的会话浏览区域。
@@ -32,7 +28,7 @@
 
 ## 安装
 
-已在 DSH `0.2.1-rc.3`、`0.2.2-rc.5` 和 `0.2.3-alpha.2` 的 `web` profile 验证；支持范围见[兼容性记录](docs/compatibility.md)。
+请在 DSH 的 `web` profile 中安装。支持范围见[兼容性记录](https://github.com/exoticknight/dsh-better-left-sidebar/blob/main/docs/compatibility.md)。
 
 ### 普通用户：npm 发布版
 
@@ -77,10 +73,6 @@ pnpm dev
 3. 打开侧栏的“插件”页，进入“更顺手的左侧栏”配置展开方式、动画和区域位置；修改布局后先看预览，再点“保存设置”。文案跟随 DSH 当前语言；在“设置 → 通用设置”切换简体中文或 English。
 4. 在同一设置页的“[小组件](docs/compact-widgets.md)”管理时钟和余额。时钟的“显示设置”可改小时制、日期、星期和时间颜色，日期与星期可同时勾选。余额的“余额币种”可选人民币或美元，保存后生效；两种币种分别记账，不做汇率换算。空间不足时，组件行会显示“空间不足，暂未显示”。
 5. 若要在窄导航栏显示其他插件的原生状态，将“工具与状态”放在“导航栏底部”，开启“收起导航时显示插件状态”并保存。导航展开时恢复各插件的完整样式；整个侧栏原生收起时，使用 DSH 自己的布局。
-
-### 从 0.1.x 升级
-
-`0.2.0` 移除了 `dsh-better-left-sidebar/slots` 类型入口与 `dsh-better-left-sidebar.footer.compact` 公共插槽，只保留内置小组件。依赖旧接口的第三方插件需要移除该集成，或暂时保留 `0.1.4`。已有时钟、布局和导航偏好继续使用；旧第三方组件 ID 不再显示为未加载项目。其他插件的页脚内容仍通过 DSH 原生插槽显示。
 
 ## 配置
 
@@ -130,7 +122,7 @@ pnpm dev:dsh --profile web plugin remove dsh-better-left-sidebar
 
 ## 兼容性
 
-支持 DSH `>=0.2.0-rc.2 <0.2.2-0`、`0.2.2-rc.5` 和 `0.2.3-alpha.2` 的 `web` profile。将“全局导航”设为“对话列表上方”时，导航列表独立滚动，为会话内容和底部工具留出空间；窗口变矮时导航区优先收缩，极端高度下可缩至 `0`。DSH 自带的“Standard mode”标签在 `567×626` 窗口和默认 `280px` 或最小 `264px` 侧栏宽度下仍可能被截断，可调宽 DSH 侧栏。详见[兼容性记录](docs/compatibility.md)。
+将“全局导航”设为“对话列表上方”时，导航列表独立滚动，为会话内容和底部工具留出空间；窗口变矮时导航区优先收缩，极端高度下可缩至 `0`。DSH 自带的“Standard mode”标签在 `567×626` 窗口和默认 `280px` 或最小 `264px` 侧栏宽度下仍可能被截断，可调宽 DSH 侧栏。
 
 ## 开发
 

@@ -2,7 +2,7 @@
 
 [简体中文](README.md) | English
 
-[![CI](https://github.com/exoticknight/dsh-better-left-sidebar/actions/workflows/ci.yml/badge.svg)](https://github.com/exoticknight/dsh-better-left-sidebar/actions/workflows/ci.yml) [![License](https://img.shields.io/github/license/exoticknight/dsh-better-left-sidebar)](LICENSE) ![DSH](https://img.shields.io/badge/DSH-0.2.2--rc.5-blue) [![Maintained with RED](https://img.shields.io/badge/maintained_with-RED-C1121F)](https://github.com/exoticknight/red)
+[![CI](https://github.com/exoticknight/dsh-better-left-sidebar/actions/workflows/ci.yml/badge.svg)](https://github.com/exoticknight/dsh-better-left-sidebar/actions/workflows/ci.yml) [![License](https://img.shields.io/github/license/exoticknight/dsh-better-left-sidebar)](LICENSE) [![Maintained with RED](https://img.shields.io/badge/maintained_with-RED-C1121F)](https://github.com/exoticknight/red)
 
 [![dsh.pub registry status](https://dsh.pub/api/badges/exoticknight/dsh-better-left-sidebar.svg)](https://dsh.pub/en/plugins/?q=exoticknight%2Fdsh-better-left-sidebar) [![Listed on DSH Market](https://raw.githubusercontent.com/2BingLing/dsh-market/master/assets/readme/badge-listed-en.svg)](https://dsh.market/?q=exoticknight%2Fdsh-better-left-sidebar)
 
@@ -15,13 +15,9 @@ A clearer DeepSeek Harness sidebar with separate navigation and conversation reg
   <img src="https://raw.githubusercontent.com/exoticknight/dsh-better-left-sidebar/main/docs/images/sidebar-hover-en.png" alt="Expanded navigation: full labels overlay the sidebar without moving the conversation pane" width="49%" />
 </div>
 
-<p align="center"><sub>Screenshots captured on DSH 0.2.1-rc.3.</sub></p>
-
 <!-- client:end -->
 
 ## Features
-
-> `0.2.0` adds a balance widget, preserves native overall collapse, and removes the old third-party widget slot. Plugins using that interface should read the upgrade notes below.
 
 - **Keep conversations in the foreground**: workspaces and conversations stay in a dedicated wide pane; expanded navigation overlays it instead of squeezing the conversation area.
 - **Tuck global entry points out of the way**: place the brand, panels, and tools along a narrow left rail to leave more room for browsing sessions.
@@ -32,7 +28,7 @@ A clearer DeepSeek Harness sidebar with separate navigation and conversation reg
 
 ## Install
 
-Verified in the `web` profile on DSH `0.2.1-rc.3`, `0.2.2-rc.5`, and `0.2.3-alpha.2`. See the [compatibility record](docs/compatibility.md) for the supported range.
+Use DSH’s `web` profile. Check the [compatibility record](https://github.com/exoticknight/dsh-better-left-sidebar/blob/main/docs/compatibility.md) for supported releases.
 
 ### Everyday users: npm release
 
@@ -77,10 +73,6 @@ pnpm dev
 3. Open **Plugins** in the sidebar, then **Better Left Sidebar** to configure expansion, animation, and region placement. Review the preview and select **Save settings** to apply changes. Copy follows DSH's active language; switch between Chinese and English in **Settings → General**.
 4. Use **[Widgets](docs/compact-widgets.md)** on the same settings page to manage the clock and balance. The clock's **Display settings** control its hour cycle, date, weekday, and time color; Date and Weekday can both be checked. The balance's **Wallet currency** selects CNY or USD after saving. These are separate balances, not exchange-rate conversions. Widgets that do not fit are marked **Hidden: not enough space**.
 5. To show other plugins' native status in the narrow rail, place **Tools and status** at **Navigation bottom**, enable **Show compact plugin status**, and save. Expanding navigation restores their full views; native overall collapse uses DSH's own layout.
-
-### Upgrade from 0.1.x
-
-`0.2.0` removes the `dsh-better-left-sidebar/slots` type entry and the `dsh-better-left-sidebar.footer.compact` public slot, retaining built-in widgets only. Third-party plugins using that interface must remove the integration or stay on `0.1.4` for now. Existing clock, layout, and navigation preferences remain usable; retired third-party ids no longer appear as unloaded widgets. Other plugins' footer content still renders through DSH's native slots.
 
 ## Configuration
 
@@ -130,7 +122,7 @@ The plugin reads no conversation content, writes no workspace files, keeps no se
 
 ## Compatibility
 
-Supports the `web` profile on DSH `>=0.2.0-rc.2 <0.2.2-0`, `0.2.2-rc.5`, and `0.2.3-alpha.2`. With Global navigation set to Above conversations, the global-navigation list scrolls independently to leave room for conversation content and footer tools; it shrinks first in short windows and can reach `0` at extreme heights. DSH's native “Standard mode” label can still truncate at a `567×626` viewport and the default `280px` or minimum `264px` sidebar width; widen the DSH sidebar if the full label matters. See the [compatibility record](docs/compatibility.md).
+With Global navigation set to Above conversations, the global-navigation list scrolls independently to leave room for conversation content and footer tools; it shrinks first in short windows and can reach `0` at extreme heights. DSH's native “Standard mode” label can still truncate at a `567×626` viewport and the default `280px` or minimum `264px` sidebar width; widen the DSH sidebar if the full label matters.
 
 ## Development
 

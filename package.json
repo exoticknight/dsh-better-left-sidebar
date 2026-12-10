@@ -1,6 +1,6 @@
 {
   "name": "dsh-better-left-sidebar",
-  "version": "0.2.4",
+  "version": "0.3.0",
   "description": "A clearer DeepSeek Harness sidebar with separate navigation and conversation regions and built-in widgets.",
   "icon": "./icon.svg",
   "license": "Apache-2.0",
@@ -37,7 +37,7 @@
   "packageManager": "pnpm@11.24.0",
   "engines": {
     "node": "^22.19.0 || >=24.0.0",
-    "dsh": ">=0.2.0-rc.2 <0.2.2-0 || 0.2.2-rc.5 || 0.2.3-alpha.2"
+    "dsh": ">=0.2.2-rc.5 <0.2.3-0 || >=0.2.3-alpha.4"
   },
   "main": "./lib/index.js",
   "exports": {
@@ -127,11 +127,11 @@
     "dshVersion": "0.2.2-rc.5"
   },
   "peerDependencies": {
-    "@deepseek-ai/dsh": ">=0.2.0-rc.2 <0.2.2-0 || 0.2.2-rc.5 || 0.2.3-alpha.2",
-    "@deepseek-ai/dsh-client-connection": ">=0.2.0-rc.2 <0.2.2-0 || 0.2.2-rc.5 || 0.2.3-alpha.2",
-    "@deepseek-ai/dsh-credentials": ">=0.2.0-rc.2 <0.2.2-0 || 0.2.2-rc.5 || 0.2.3-alpha.2",
-    "@deepseek-ai/dsh-launch-environment": ">=0.2.0-rc.2 <0.2.2-0 || 0.2.2-rc.5 || 0.2.3-alpha.2",
-    "@deepseek-ai/dsh-llm": ">=0.2.0-rc.2 <0.2.2-0 || 0.2.2-rc.5 || 0.2.3-alpha.2"
+    "@deepseek-ai/dsh": ">=0.2.2-rc.5 <0.2.3-0 || >=0.2.3-alpha.4",
+    "@deepseek-ai/dsh-client-connection": ">=0.2.2-rc.5 <0.2.3-0 || >=0.2.3-alpha.4",
+    "@deepseek-ai/dsh-credentials": ">=0.2.2-rc.5 <0.2.3-0 || >=0.2.3-alpha.4",
+    "@deepseek-ai/dsh-launch-environment": ">=0.2.2-rc.5 <0.2.3-0 || >=0.2.3-alpha.4",
+    "@deepseek-ai/dsh-llm": ">=0.2.2-rc.5 <0.2.3-0 || >=0.2.3-alpha.4"
   },
   "peerDependenciesMeta": {
     "@deepseek-ai/dsh": {
