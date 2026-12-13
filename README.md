@@ -2,7 +2,7 @@
 
 简体中文 | [English](README.en.md)
 
-[![CI](https://github.com/exoticknight/dsh-better-left-sidebar/actions/workflows/ci.yml/badge.svg)](https://github.com/exoticknight/dsh-better-left-sidebar/actions/workflows/ci.yml) [![License](https://img.shields.io/github/license/exoticknight/dsh-better-left-sidebar)](LICENSE) [![Maintained with RED](https://img.shields.io/badge/maintained_with-RED-C1121F)](https://github.com/exoticknight/red)
+[![CI](https://github.com/exoticknight/dsh-better-left-sidebar/actions/workflows/ci.yml/badge.svg)](https://github.com/exoticknight/dsh-better-left-sidebar/actions/workflows/ci.yml) [![License](https://img.shields.io/github/license/exoticknight/dsh-better-left-sidebar)](LICENSE) ![DSH](https://img.shields.io/badge/DSH-0.3.0--rc.1-blue) [![Maintained with RED](https://img.shields.io/badge/maintained_with-RED-C1121F)](https://github.com/exoticknight/red)
 
 [![dsh.pub registry status](https://dsh.pub/api/badges/exoticknight/dsh-better-left-sidebar.svg)](https://dsh.pub/en/plugins/?q=exoticknight%2Fdsh-better-left-sidebar) [![Listed on DSH Market](https://raw.githubusercontent.com/2BingLing/dsh-market/master/assets/readme/badge-listed-en.svg)](https://dsh.market/?q=exoticknight%2Fdsh-better-left-sidebar)
 
@@ -28,7 +28,9 @@
 
 ## 安装
 
-请在 DSH 的 `web` profile 中安装。支持范围见[兼容性记录](https://github.com/exoticknight/dsh-better-left-sidebar/blob/main/docs/compatibility.md)。
+已在 DSH `0.3.0-rc.1` 和 `0.2.2-rc.5` 的 `web` profile 中验证。完整支持范围见[兼容性记录](https://github.com/exoticknight/dsh-better-left-sidebar/blob/main/docs/compatibility.md)。
+
+**升级前请检查 Node.js 版本。** 插件 `0.4.0` 要求运行 DSH 的 Node.js 为 24.x（至少 `24.22.3`）或 `26.13.1` 及以上。如暂时无法升级运行环境，请保留插件 `0.3.0`。
 
 ### 普通用户：npm 发布版
 
@@ -102,7 +104,13 @@ dsh plugin --profile web remove dsh-better-left-sidebar
 dsh plugin --profile web add dsh-better-left-sidebar
 ```
 
-历史版本见 [查看 GitHub Releases](https://github.com/exoticknight/dsh-better-left-sidebar/releases)。
+如需回滚，移除当前版本后，用以下命令安装上一版，再重启 DSH：
+
+```sh
+dsh plugin --profile web add dsh-better-left-sidebar@0.3.0
+```
+
+历史版本见 [GitHub Releases](https://github.com/exoticknight/dsh-better-left-sidebar/releases)。
 
 移除插件只会卸载插件包；当前 DSH profile 中的会话和其他插件会保留。
 

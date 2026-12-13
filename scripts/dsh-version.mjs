@@ -3,12 +3,14 @@ import { createInterface } from 'node:readline/promises'
 
 // Keep the development fallback pinned to the latest adapted prerelease;
 // do not resolve a moving dist-tag during init.
-export const DEFAULT_DSH_VERSION = '0.2.2-rc.5'
+export const DEFAULT_DSH_VERSION = '0.3.0-rc.1'
 
 export function exactDshVersion(input) {
-  const value = input.trim() === '0.2' ? DEFAULT_DSH_VERSION : input.trim()
+  const value = input.trim()
+  if (value === '0.2') return '0.2.2-rc.5'
+  if (value === '0.3') return DEFAULT_DSH_VERSION
   if (!semver.valid(value) || value !== semver.valid(value))
-    throw new Error(`Invalid DSH version "${input}". Use 0.2 or an exact version, e.g. ${DEFAULT_DSH_VERSION}.`)
+    throw new Error(`Invalid DSH version "${input}". Use 0.2, 0.3 or an exact version, e.g. ${DEFAULT_DSH_VERSION}.`)
   return value
 }
 
@@ -19,7 +21,7 @@ export async function chooseDshVersion(value, {
     try {
       return await new Promise((resolve, reject) => {
         terminal.once('close', () => resolve(''))
-        terminal.question(`Target DSH version [0.2 = ${DEFAULT_DSH_VERSION}]: `)
+        terminal.question(`Target DSH version [0.3 = ${DEFAULT_DSH_VERSION}]: `)
           .then(resolve, reject)
       })
     } finally {

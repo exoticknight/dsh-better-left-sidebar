@@ -4,7 +4,7 @@ AI agents: start at [AGENTS.md](../AGENTS.md), which routes each task to a playb
 
 ## Requirements
 
-- Node.js `^22.19.0 || >=24.0.0`
+- Node.js `^24.22.3 || >=26.13.1`
 - pnpm, at the version pinned by `packageManager` (`corepack enable` picks it up)
 - A DSH CLI for local testing: `pnpm dev:cli [version]` installs one into `.dsh-cli/`, used only for this repository (see Isolated DSH).
 
@@ -53,7 +53,7 @@ pnpm verify
 
 All local testing happens in `.dsh-dev/`, a DSH home inside the repository. Your daily DSH home (`~/.dsh`) is never used.
 
-Init asks for a target version and falls back to `0.2.2-rc.5`. `config.dshVersion` pins the default for `pnpm dev:cli`. The optional DSH host peer and `engines.dsh` carry the same bounded compatibility range. `pnpm-workspace.yaml` sets `autoInstallPeers: false` so a normal workspace install does not pull in the CLI; install additional development peers explicitly.
+`pnpm dev:cli` uses `config.dshVersion` (`0.3.0-rc.1`). Use `pnpm dev:cli 0.2` for `0.2.2-rc.5` and `pnpm dev:cli 0.3` to switch back. The optional DSH host peer and `engines.dsh` carry the same compatibility range. `pnpm-workspace.yaml` sets `autoInstallPeers: false` so a normal workspace install does not pull in the CLI; install additional development peers explicitly.
 
 - `pnpm dev` links this checkout into `.dsh-dev` with `dsh plugin --profile <profile> add .`, checks that the install really landed there, and starts the web profile on a free port without opening a browser. The printed link contains a login token; do not share it.
 - The install is a link: after a change, run `pnpm build`, stop DSH with `Ctrl+C`, and run `pnpm dev` again.

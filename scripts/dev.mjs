@@ -43,7 +43,7 @@ if (command === 'clean') {
 
 if (command === 'cli') {
   const requested = rest[0] ?? pkg.config?.dshVersion ?? DEFAULT_DSH_VERSION
-  const version = requested === '0.2' ? exactDshVersion(requested) : requested
+  const version = requested === '0.2' || requested === '0.3' ? exactDshVersion(requested) : requested
   if (!/^[0-9A-Za-z.-]+$/.test(version))
     throw new Error(`Not a DSH version or dist-tag: ${version}.`)
   // npm, not pnpm: .dsh-cli is a standalone tool directory outside this

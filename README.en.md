@@ -2,7 +2,7 @@
 
 [简体中文](README.md) | English
 
-[![CI](https://github.com/exoticknight/dsh-better-left-sidebar/actions/workflows/ci.yml/badge.svg)](https://github.com/exoticknight/dsh-better-left-sidebar/actions/workflows/ci.yml) [![License](https://img.shields.io/github/license/exoticknight/dsh-better-left-sidebar)](LICENSE) [![Maintained with RED](https://img.shields.io/badge/maintained_with-RED-C1121F)](https://github.com/exoticknight/red)
+[![CI](https://github.com/exoticknight/dsh-better-left-sidebar/actions/workflows/ci.yml/badge.svg)](https://github.com/exoticknight/dsh-better-left-sidebar/actions/workflows/ci.yml) [![License](https://img.shields.io/github/license/exoticknight/dsh-better-left-sidebar)](LICENSE) ![DSH](https://img.shields.io/badge/DSH-0.3.0--rc.1-blue) [![Maintained with RED](https://img.shields.io/badge/maintained_with-RED-C1121F)](https://github.com/exoticknight/red)
 
 [![dsh.pub registry status](https://dsh.pub/api/badges/exoticknight/dsh-better-left-sidebar.svg)](https://dsh.pub/en/plugins/?q=exoticknight%2Fdsh-better-left-sidebar) [![Listed on DSH Market](https://raw.githubusercontent.com/2BingLing/dsh-market/master/assets/readme/badge-listed-en.svg)](https://dsh.market/?q=exoticknight%2Fdsh-better-left-sidebar)
 
@@ -28,7 +28,9 @@ A clearer DeepSeek Harness sidebar with separate navigation and conversation reg
 
 ## Install
 
-Use DSH’s `web` profile. Check the [compatibility record](https://github.com/exoticknight/dsh-better-left-sidebar/blob/main/docs/compatibility.md) for supported releases.
+Verified with the `web` profile on DSH `0.3.0-rc.1` and `0.2.2-rc.5`. See the [compatibility record](https://github.com/exoticknight/dsh-better-left-sidebar/blob/main/docs/compatibility.md) for the full range.
+
+**Check your Node.js version before upgrading.** Plugin `0.4.0` requires DSH to run on Node.js 24.x (at least `24.22.3`) or `26.13.1` and later. If you cannot upgrade the runtime yet, keep plugin `0.3.0`.
 
 ### Everyday users: npm release
 
@@ -100,6 +102,12 @@ dsh plugin --profile web remove dsh-better-left-sidebar
 
 ```sh
 dsh plugin --profile web add dsh-better-left-sidebar
+```
+
+To roll back, remove the current version, install the previous release with this command, then restart DSH:
+
+```sh
+dsh plugin --profile web add dsh-better-left-sidebar@0.3.0
 ```
 
 [View GitHub Releases](https://github.com/exoticknight/dsh-better-left-sidebar/releases).

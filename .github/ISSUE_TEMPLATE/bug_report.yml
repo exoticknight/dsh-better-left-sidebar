@@ -7,7 +7,7 @@ body:
     id: plugin-version
     attributes:
       label: Plugin version
-      placeholder: 0.1.0
+      placeholder: 0.4.0
     validations:
       required: true
   - type: input
@@ -15,7 +15,7 @@ body:
     attributes:
       label: DSH version
       description: Output of `dsh --version`.
-      placeholder: '0.2.2-rc.5'
+      placeholder: '0.3.0-rc.1'
     validations:
       required: true
   - type: textarea
